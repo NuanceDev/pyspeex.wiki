@@ -12,7 +12,7 @@ Build the libraries according to the python versions:
 > Python 2.6 to 3.2:	Microsoft Visual C++ Compiler for Python 2.7
 > (Alternatively, Visual Studio 2008 if you have access to it)
 
-* Take the speex directory from `include\` and drop it into `C:\Python27\include` (from both libraries, all headers should  reside inside the speex directory, at the end you should have `C:\Python27\include\speex\speex_types.h`)
-* Drop both `.lib` files  into `C:\Python27\libs` and call them `speex.lib` and `speexdsp.lib`
+* Take the speex directory from `include\` and drop it into `C:\Python27\include\` (from both libraries, all headers should  reside inside the speex directory, at the end you should have `C:\Python27\include\speex\speex_types.h`)
+* Drop both `.lib` files  into `C:\Python27\libs\` and call them `speex.lib` and `speexdsp.lib`
 
 Hit `pip install <path-to-pyspeex.tar.gz>` from the MSVC directory (should contain vsvarsall.bat)
